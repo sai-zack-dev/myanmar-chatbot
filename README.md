@@ -30,7 +30,7 @@ myanmar-chatbot/
 ### 1. Clone or download the project
 
 ```bash
-git clone https://github.com/your-username/myanmar-chatbot.git
+git clone https://github.com/sai-zack-dev/myanmar-chatbot.git
 cd myanmar-chatbot
 ```
 
