@@ -104,6 +104,10 @@ Open `index.html` directly in your browser — double-click the file or drag it 
 
 Make sure the **BASE URL** field at the top shows `http://localhost:5005`, then click **ping ↻** to confirm the connection. The status indicator in the top-right corner will turn green when connected.
 
+| Chat | Emotion | Raw |
+|--------|----------|-------------|
+<image src="assets/chat.png" /> | <image src="assets/emotion.png" /> | <image src="assets/raw.png" />
+
 ---
 
 ## API Endpoints
@@ -226,14 +230,13 @@ deactivate
 
 ---
 
-## Quick Reference
+## Project Purpose
 
-| Task | Command |
-|------|---------|
-| Activate venv (Mac/Linux) | `source venv/bin/activate` |
-| Activate venv (Windows) | `venv\Scripts\activate` |
-| Install dependencies | `pip install -r requirements.txt` |
-| Start server | `python app.py` |
-| Stop server | `Ctrl + C` |
-| Deactivate venv | `deactivate` |
-| Save new packages | `pip freeze > requirements.txt` |
+This project is intended for:
+
+- Educational purposes
+- Research and experimentation inspired by the world’s first chatbot, ELIZA
+- Reimagining conversational AI in the Burmese language
+- Learning, extension, and experimentation by students and developers
+
+Please note that this project is primarily for study and experimental use.
